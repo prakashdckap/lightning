@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Env and secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+*.pem
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Logs and cache
+*.log
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Uploads and generated files
+backend/uploads/
+backend/files/
+backend/*.pt
+backend/*.db
+backend/lighting.db

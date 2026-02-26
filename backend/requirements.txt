@@ -1,0 +1,33 @@
+# FastAPI & server
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Database (SQLite for local dev; asyncpg for PostgreSQL/Docker)
+sqlalchemy[asyncio]==2.0.36
+aiosqlite==0.20.0
+asyncpg==0.30.0
+
+# Config & validation
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# File upload
+python-multipart==0.0.17
+
+# Image processing (preview: glow, night mode, gamma)
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Optional: AI/ML (uncomment for full pipeline)
+# ultralytics>=8.0.0
+# torch>=2.0.0
+# openai>=1.0.0
+
+# OpenAI for explanation (optional)
+openai>=1.0.0
+
+# Optional: SAM 2 for precise zone masks (set USE_SAM2=true)
+# pip install sam2  # then set USE_SAM2=true in .env
+
+# Optional: IC = Inpainting + Composition (set USE_INPAINTING=true, GPU recommended)
+# pip install diffusers transformers accelerate torch
